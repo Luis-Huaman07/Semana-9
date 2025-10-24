@@ -1,0 +1,6 @@
+C:\Users\LENOVO\OneDrive\Documentos\FunAlg-6414\Prototipo1\Prototipo1\bin\Debug\Prototipo1.dll
+C:\Users\LENOVO\OneDrive\Documentos\FunAlg-6414\Prototipo1\Prototipo1\bin\Debug\Prototipo1.pdb
+C:\Users\LENOVO\OneDrive\Documentos\FunAlg-6414\Prototipo1\Prototipo1\obj\Debug\Prototipo1.csproj.AssemblyReference.cache
+C:\Users\LENOVO\OneDrive\Documentos\FunAlg-6414\Prototipo1\Prototipo1\obj\Debug\Prototipo1.csproj.CoreCompileInputs.cache
+C:\Users\LENOVO\OneDrive\Documentos\FunAlg-6414\Prototipo1\Prototipo1\obj\Debug\Prototipo1.dll
+C:\Users\LENOVO\OneDrive\Documentos\FunAlg-6414\Prototipo1\Prototipo1\obj\Debug\Prototipo1.pdb
